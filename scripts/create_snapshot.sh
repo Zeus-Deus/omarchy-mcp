@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-VERSION="3.8.0"
+VERSION="3.8.2"
 SNAPSHOT_DIR="data/snapshots/omarchy-${VERSION}-processed"
 
 echo "📸 Creating snapshot for Omarchy v${VERSION}..."
