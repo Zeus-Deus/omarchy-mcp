@@ -1,0 +1,29 @@
+[
+  {
+    "version": "3.8.2",
+    "section_id": 0,
+    "title": "Overview",
+    "content": "# Omarchy 3.8.2\r\n\r\nUpdate existing installations using Update > Omarchy from Omarchy menu (Super + Alt + Space).\r\n\r\nInstall on new machines with the ISO:\r\n\r\nDownload: https://iso.omarchy.org/omarchy-3.8.2.iso\r\nSHA256: dc3d096ed17f50cadc74d5f2fe1914b12e1ba6b69e84447225deaf1896a0820d",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.2",
+    "published": "2026-05-24T11:23:18Z"
+  },
+  {
+    "version": "3.8.2",
+    "section_id": 1,
+    "title": "What's Changed",
+    "content": "* Fix logs uploading by switching to Omarchy-owned log container by @ryanrhughes \r\n* Fix compatibility with Hyprland 0.55 (but without converting configs to lua) @tuklu, @dhh\r\n* Fix cases where boot could put you on the wrong channel by @ryanrhughes",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.2",
+    "published": "2026-05-24T11:23:18Z"
+  },
+  {
+    "version": "3.8.2",
+    "section_id": 2,
+    "title": "New Contributors",
+    "content": "* @tuklu made their first contribution in https://github.com/basecamp/omarchy/pull/5922\r\n\r\n**Full Changelog**: https://github.com/basecamp/omarchy/compare/v3.8.1...v3.8.2",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.2",
+    "published": "2026-05-24T11:23:18Z"
+  }
+]

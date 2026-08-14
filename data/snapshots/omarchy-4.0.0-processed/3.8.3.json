@@ -1,0 +1,38 @@
+[
+  {
+    "version": "3.8.3",
+    "section_id": 0,
+    "title": "Overview",
+    "content": "# Omarchy 3.8.3\r\n\r\nUpdate existing installations using Update > Omarchy from Omarchy menu (Super + Alt + Space).\r\n\r\nInstall on new machines with the ISO:\r\n\r\nDownload: https://iso.omarchy.org/omarchy-3.8.3.iso\r\nSHA256: 40c9368eeb7e021a13d0899b379517843b4839f6e7721473169369fbd0fe61ac",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.3",
+    "published": "2026-07-13T23:10:19Z"
+  },
+  {
+    "version": "3.8.3",
+    "section_id": 1,
+    "title": "Additions",
+    "content": "- Add easier tmux pane controls with `Alt+Enter` / `Alt+Shift+Enter` / `Alt+Escape` splits, plus CSI-u `Shift+Return` encoding across Alacritty, Foot, Ghostty, and Kitty so tmux can distinguish the bindings. Existing customized configs are migrated without duplicating pane bindings or Foot sections by @dhh\r\n- Set tmux window titles, including the hostname, for better remote server identification in Hyprland groups and migrate the settings to existing configs by @dhh\r\n- Add `cy` alias for running Codex with full local access by @dhh\r\n- Add `mup` alias for updating mise without the release-age guard by @dhh\r\n- Add gtk text scaling at 0.95 on the 2026 Dell XPS 13 DX13260 by @dhh",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.3",
+    "published": "2026-07-13T23:10:19Z"
+  },
+  {
+    "version": "3.8.3",
+    "section_id": 2,
+    "title": "Fixes",
+    "content": "- Fix the wrong keyboard layout at the LUKS prompt on Plymouth 26 by bundling `/etc/vconsole.conf` into the initramfs by @Zeus-Deus\r\n- Fix missing Mesa Vulkan drivers on systems installed before `vulkan.sh` via a hardware-aware backfill migration by @sridhar-3009\r\n- Fix power-profile udev rules failing on wakeup on USB-C-only laptops by dropping the fixed transient unit name by @DiegoMirner\r\n- Fix missing `sof-firmware` audio across Intel SOF DSP platforms, including Arrow Lake, Meteor Lake, Wildcat Lake, and Panther Lake, and request a reboot when firmware is newly installed by @dhh\r\n- Fix repeated fingerprint setup failing when `libfprint-git` is already installed by checking the exact installed package rather than its providers by @dhh\r\n- Fix package removal migrations targeting absent package names when an installed package merely provides that name by @dhh",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.3",
+    "published": "2026-07-13T23:10:19Z"
+  },
+  {
+    "version": "3.8.3",
+    "section_id": 3,
+    "title": "New Contributors",
+    "content": "- @Zeus-Deus made their first contribution in https://github.com/basecamp/omarchy/pull/6183\r\n- @sridhar-3009 made their first contribution in https://github.com/basecamp/omarchy/pull/6199\r\n- @DiegoMirner made their first contribution in https://github.com/basecamp/omarchy/pull/6091\r\n\r\n**Full Changelog**: https://github.com/basecamp/omarchy/compare/v3.8.2...v3.8.3",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.3",
+    "published": "2026-07-13T23:10:19Z"
+  }
+]

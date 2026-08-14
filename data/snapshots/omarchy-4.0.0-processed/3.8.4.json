@@ -1,0 +1,20 @@
+[
+  {
+    "version": "3.8.4",
+    "section_id": 0,
+    "title": "Overview",
+    "content": "# Omarchy 3.8.4\r\n\r\nUpdate existing installations using Update > Omarchy from Omarchy menu (Super + Alt + Space).\r\n\r\nInstall on new machines with the ISO:\r\n\r\nDownload: https://iso.omarchy.org/omarchy-3.8.4.iso\r\nSHA256: 7bc1dc7d98f3d088e57dc06581a494ea441fb15f3edd191360fd1696931bd895",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.4",
+    "published": "2026-07-21T00:21:50Z"
+  },
+  {
+    "version": "3.8.4",
+    "section_id": 1,
+    "title": "Fixes",
+    "content": "* Fix Neovim theme symlink pointing at the Omarchy 4 theme location by @dhh\r\n* Fix Install > Gaming > Retroarch installer by @dhh\r\n* Fix Foot bindings migration by @dhh\r\n* Fix waybar not restarting correctly by @dhh\r\n\r\n**Full Changelog**: https://github.com/basecamp/omarchy/compare/v3.8.3...v3.8.4",
+    "type": "release_note",
+    "url": "https://github.com/basecamp/omarchy/releases/tag/v3.8.4",
+    "published": "2026-07-21T00:21:50Z"
+  }
+]
