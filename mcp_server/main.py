@@ -83,6 +83,12 @@ def search_documentation(
     if omarchy_version:
         where_filter["version"] = omarchy_version
     
+    # Chroma requires a single root operator when combining filters.
+    if len(where_filter) > 1:
+        where_filter = {
+            "$and": [{key: value} for key, value in where_filter.items()]
+        }
+
     # Query Chroma
     results = collection.query(
         query_embeddings=[query_embedding],

@@ -262,6 +262,8 @@ print(f'Documents: {collection.count()}')
 
 Issues and pull requests welcome at https://github.com/Zeus-Deus/omarchy-mcp
 
+For local filter regression checks and the optional 20-question documentation retrieval evaluation, see [tests/retrieval/README.md](tests/retrieval/README.md).
+
 ## License
 
 GNU General Public License v3.0 (GPL-3.0)
