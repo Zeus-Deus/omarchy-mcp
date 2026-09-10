@@ -1,0 +1,722 @@
+[
+  {
+    "recorded_at": "2026-09-10T16:16:06.689170+00:00",
+    "corpus": {
+      "path": "data/snapshots/omarchy-4.0.0-processed",
+      "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+      "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+    },
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256
+    },
+    "environment": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "chromadb": "0.5.23",
+        "sentence-transformers": "3.4.1",
+        "transformers": "4.46.3",
+        "torch": "2.6.0+cpu",
+        "numpy": "1.26.4",
+        "mcp": "1.29.0"
+      }
+    },
+    "fixture_sha256": "33252b8dd8719aea0a062c4c948124d4ec24a16cf67e0f908bab6a45968d6a8f",
+    "server_sha256": "0cb286c857785c363e0c8b58e2806380bd4ae932e19e535bcd86f2c90d561bba",
+    "ingestion_sha256": "f7f8e0f704bdc068cb1cc0f6a512906aad4e27817fe001a81bc2902efb3aa141",
+    "indexed_documents": 286,
+    "indexed_sources": {
+      "omarchy": 86,
+      "omarchy_releases": 200
+    },
+    "filter_mode": "source",
+    "counts": {
+      "pass": 17,
+      "miss": 3,
+      "error": 0
+    },
+    "hit_at_5": 0.85,
+    "mrr_at_5": 0.6475,
+    "configuration": "upstream-source",
+    "cases": [
+      {
+        "id": "updates",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "web-app-install",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "monitor-scaling",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "input-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-select",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-create",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "fonts",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "terminal-choice",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-customization",
+        "status": "pass",
+        "rank": 5
+      },
+      {
+        "id": "workspace-move",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "snapshot-restore",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "sleep-toggle",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-history",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "ssh-port-forward",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "windows-vm-resources",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "fingerprint-setup",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "clipboard-history",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "ocr",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "dictation-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "neovim-leader",
+        "status": "pass",
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "recorded_at": "2026-09-10T16:17:02.546086+00:00",
+    "corpus": {
+      "path": "data/snapshots/omarchy-4.0.0-processed",
+      "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+      "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+    },
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256
+    },
+    "environment": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "chromadb": "0.5.23",
+        "sentence-transformers": "3.4.1",
+        "transformers": "4.46.3",
+        "torch": "2.6.0+cpu",
+        "numpy": "1.26.4",
+        "mcp": "1.29.0"
+      }
+    },
+    "fixture_sha256": "33252b8dd8719aea0a062c4c948124d4ec24a16cf67e0f908bab6a45968d6a8f",
+    "server_sha256": "0cb286c857785c363e0c8b58e2806380bd4ae932e19e535bcd86f2c90d561bba",
+    "ingestion_sha256": "f7f8e0f704bdc068cb1cc0f6a512906aad4e27817fe001a81bc2902efb3aa141",
+    "indexed_documents": 286,
+    "indexed_sources": {
+      "omarchy": 86,
+      "omarchy_releases": 200
+    },
+    "filter_mode": "combined",
+    "counts": {
+      "pass": 0,
+      "miss": 0,
+      "error": 20
+    },
+    "hit_at_5": 0.0,
+    "mrr_at_5": 0.0,
+    "configuration": "upstream-combined",
+    "cases": [
+      {
+        "id": "updates",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "web-app-install",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "monitor-scaling",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "input-config",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "theme-select",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "theme-create",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "fonts",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "terminal-choice",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "shell-customization",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "workspace-move",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "snapshot-restore",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "sleep-toggle",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "shell-history",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "ssh-port-forward",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "windows-vm-resources",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "fingerprint-setup",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "clipboard-history",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "ocr",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "dictation-config",
+        "status": "error",
+        "rank": null
+      },
+      {
+        "id": "neovim-leader",
+        "status": "error",
+        "rank": null
+      }
+    ]
+  },
+  {
+    "recorded_at": "2026-09-10T16:17:34.825599+00:00",
+    "corpus": {
+      "path": "data/snapshots/omarchy-4.0.0-processed",
+      "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+      "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+    },
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256
+    },
+    "environment": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "chromadb": "0.5.23",
+        "sentence-transformers": "3.4.1",
+        "transformers": "4.46.3",
+        "torch": "2.6.0+cpu",
+        "numpy": "1.26.4",
+        "mcp": "1.29.0"
+      }
+    },
+    "fixture_sha256": "33252b8dd8719aea0a062c4c948124d4ec24a16cf67e0f908bab6a45968d6a8f",
+    "server_sha256": "51a0f97f99f30080be94edc6b9163b41260987c6208010a0a46d26a1a36aa257",
+    "ingestion_sha256": "f7f8e0f704bdc068cb1cc0f6a512906aad4e27817fe001a81bc2902efb3aa141",
+    "indexed_documents": 286,
+    "indexed_sources": {
+      "omarchy": 86,
+      "omarchy_releases": 200
+    },
+    "filter_mode": "combined",
+    "counts": {
+      "pass": 20,
+      "miss": 0,
+      "error": 0
+    },
+    "hit_at_5": 1.0,
+    "mrr_at_5": 0.7375,
+    "configuration": "fixed-combined-first",
+    "cases": [
+      {
+        "id": "updates",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "web-app-install",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "monitor-scaling",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "input-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-select",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-create",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "fonts",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "terminal-choice",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-customization",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "workspace-move",
+        "status": "pass",
+        "rank": 4
+      },
+      {
+        "id": "snapshot-restore",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "sleep-toggle",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-history",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "ssh-port-forward",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "windows-vm-resources",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "fingerprint-setup",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "clipboard-history",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "ocr",
+        "status": "pass",
+        "rank": 4
+      },
+      {
+        "id": "dictation-config",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "neovim-leader",
+        "status": "pass",
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "recorded_at": "2026-09-10T16:20:14.755108+00:00",
+    "corpus": {
+      "path": "data/snapshots/omarchy-4.0.0-processed",
+      "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+      "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+    },
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256
+    },
+    "environment": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "chromadb": "0.5.23",
+        "sentence-transformers": "3.4.1",
+        "transformers": "4.46.3",
+        "torch": "2.6.0+cpu",
+        "numpy": "1.26.4",
+        "mcp": "1.29.0"
+      }
+    },
+    "fixture_sha256": "33252b8dd8719aea0a062c4c948124d4ec24a16cf67e0f908bab6a45968d6a8f",
+    "server_sha256": "51a0f97f99f30080be94edc6b9163b41260987c6208010a0a46d26a1a36aa257",
+    "ingestion_sha256": "f7f8e0f704bdc068cb1cc0f6a512906aad4e27817fe001a81bc2902efb3aa141",
+    "indexed_documents": 286,
+    "indexed_sources": {
+      "omarchy": 86,
+      "omarchy_releases": 200
+    },
+    "filter_mode": "combined",
+    "counts": {
+      "pass": 19,
+      "miss": 1,
+      "error": 0
+    },
+    "hit_at_5": 0.95,
+    "mrr_at_5": 0.6875,
+    "configuration": "fixed-combined-repeat",
+    "cases": [
+      {
+        "id": "updates",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "web-app-install",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "monitor-scaling",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "input-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-select",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-create",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "fonts",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "terminal-choice",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-customization",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "workspace-move",
+        "status": "pass",
+        "rank": 4
+      },
+      {
+        "id": "snapshot-restore",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "sleep-toggle",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-history",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "ssh-port-forward",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "windows-vm-resources",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "fingerprint-setup",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "clipboard-history",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "ocr",
+        "status": "pass",
+        "rank": 4
+      },
+      {
+        "id": "dictation-config",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "neovim-leader",
+        "status": "pass",
+        "rank": 4
+      }
+    ]
+  },
+  {
+    "recorded_at": "2026-09-10T16:21:04.166189+00:00",
+    "corpus": {
+      "path": "data/snapshots/omarchy-4.0.0-processed",
+      "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+      "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+    },
+    "model": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "max_seq_length": 256
+    },
+    "environment": {
+      "python": "3.11.15",
+      "platform": "Windows-10-10.0.26200-SP0",
+      "packages": {
+        "chromadb": "0.5.23",
+        "sentence-transformers": "3.4.1",
+        "transformers": "4.46.3",
+        "torch": "2.6.0+cpu",
+        "numpy": "1.26.4",
+        "mcp": "1.29.0"
+      }
+    },
+    "fixture_sha256": "33252b8dd8719aea0a062c4c948124d4ec24a16cf67e0f908bab6a45968d6a8f",
+    "server_sha256": "51a0f97f99f30080be94edc6b9163b41260987c6208010a0a46d26a1a36aa257",
+    "ingestion_sha256": "f7f8e0f704bdc068cb1cc0f6a512906aad4e27817fe001a81bc2902efb3aa141",
+    "indexed_documents": 286,
+    "indexed_sources": {
+      "omarchy": 86,
+      "omarchy_releases": 200
+    },
+    "filter_mode": "source",
+    "counts": {
+      "pass": 17,
+      "miss": 3,
+      "error": 0
+    },
+    "hit_at_5": 0.85,
+    "mrr_at_5": 0.6475,
+    "configuration": "fixed-source",
+    "cases": [
+      {
+        "id": "updates",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "web-app-install",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "monitor-scaling",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "input-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-select",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "theme-create",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "fonts",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "terminal-choice",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-customization",
+        "status": "pass",
+        "rank": 5
+      },
+      {
+        "id": "workspace-move",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "snapshot-restore",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "sleep-toggle",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "shell-history",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "ssh-port-forward",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "windows-vm-resources",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "fingerprint-setup",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "clipboard-history",
+        "status": "pass",
+        "rank": 1
+      },
+      {
+        "id": "ocr",
+        "status": "miss",
+        "rank": null
+      },
+      {
+        "id": "dictation-config",
+        "status": "pass",
+        "rank": 2
+      },
+      {
+        "id": "neovim-leader",
+        "status": "pass",
+        "rank": 4
+      }
+    ]
+  }
+]

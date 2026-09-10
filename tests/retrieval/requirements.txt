@@ -1,0 +1,8 @@
+# Optional evaluation environment; these do not change runtime requirements.
+# Install the CPU build of torch separately as described in README.md.
+mcp==1.29.0
+sentence-transformers==3.4.1
+transformers==4.46.3
+chromadb==0.5.23
+numpy==1.26.4
+posthog==5.4.0

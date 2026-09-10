@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "corpus": {
+    "path": "data/snapshots/omarchy-4.0.0-processed",
+    "upstream_commit": "eb858b334947094009b79fab7d55b068b0c6c83b",
+    "manifest_sha256": "6a07ef4dd1ae6a2de611e92b8e040eed3fdea5fbd3fc31f534092528d10e6d84"
+  },
+  "model": {
+    "name": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "cases": [
+    {"id": "updates", "query": "How should I update Omarchy and its packages without missing configuration migrations?", "file": "manual_updates.json", "expected": {"source": "omarchy", "page": "Updates #", "section": "manual", "version": "4.0.0", "contains": ["Update > Omarchy", "migrations"]}},
+    {"id": "web-app-install", "query": "How can I add my own website as a web app in the launcher?", "file": "manual_web-apps.json", "expected": {"source": "omarchy", "page": "Web Apps #", "section": "manual", "version": "4.0.0", "contains": ["Install > Web App", "app URL"]}},
+    {"id": "monitor-scaling", "query": "Where do I configure fractional scaling for a 4K monitor?", "file": "manual_monitors.json", "expected": {"source": "omarchy", "page": "Monitors #", "section": "manual", "version": "4.0.0", "contains": ["~/.config/hypr/monitors.conf", "GDK_SCALE"]}},
+    {"id": "input-config", "query": "Where can I change keyboard repeat speed and touchpad natural scrolling?", "file": "manual_keyboard-mouse-trackpad.json", "expected": {"source": "omarchy", "page": "Keyboard, Mouse, Trackpad #", "section": "manual", "version": "4.0.0", "contains": ["~/.config/hypr/input.conf", "natural_scroll"]}},
+    {"id": "theme-select", "query": "How do I select a desktop theme and cycle through its background images?", "file": "manual_themes.json", "expected": {"source": "omarchy", "page": "Themes #", "section": "manual", "version": "4.0.0", "contains": ["Style > Theme", "Super + Ctrl + Space"]}},
+    {"id": "theme-create", "query": "Where should I put a custom Omarchy theme and which file defines its colors?", "file": "manual_making-your-own-theme.json", "expected": {"source": "omarchy", "page": "Making your own theme #", "section": "manual", "version": "4.0.0", "contains": ["~/.config/omarchy/themes", "colors.toml"]}},
+    {"id": "fonts", "query": "What is the default font, and where can I change the terminal font?", "file": "manual_fonts.json", "expected": {"source": "omarchy", "page": "Fonts #", "section": "manual", "version": "4.0.0", "contains": ["JetBrainsMono Nerd Font", "Style > Font"]}},
+    {"id": "terminal-choice", "query": "Can I replace Alacritty with Ghostty or Kitty, and which menu installs an alternative terminal?", "file": "manual_terminal.json", "expected": {"source": "omarchy", "page": "Terminal #", "section": "manual", "version": "4.0.0", "contains": ["Ghostty", "Install > Terminal"]}},
+    {"id": "shell-customization", "query": "Where should I add my own shell aliases and exports so updates do not overwrite them?", "file": "manual_dotfiles.json", "expected": {"source": "omarchy", "page": "Dotfiles #", "section": "manual", "version": "4.0.0", "contains": ["~/.bashrc", "will not be overwritten on updates"]}},
+    {"id": "workspace-move", "query": "How do I move the focused window to workspace two without switching to that workspace?", "file": "manual_navigation.json", "expected": {"source": "omarchy", "page": "Navigation #", "section": "manual", "version": "4.0.0", "contains": ["Super + Shift + Alt + 2", "without switching to it"]}},
+    {"id": "snapshot-restore", "query": "Does restoring a system snapshot also recover my home directory and personal files?", "file": "manual_system-snapshots.json", "expected": {"source": "omarchy", "page": "System snapshots #", "section": "manual", "version": "4.0.0", "contains": ["but not your /home", "not for recovering lost personal files"]}},
+    {"id": "sleep-toggle", "query": "Where can I disable suspend or hibernation when sleep is unreliable on my laptop?", "file": "manual_system-sleep.json", "expected": {"source": "omarchy", "page": "System sleep #", "section": "manual", "version": "4.0.0", "contains": ["Setup > System Sleep", "Disable Suspend"]}},
+    {"id": "shell-history", "query": "How can I fuzzy search through previous commands in the terminal?", "file": "manual_shell-tools.json", "expected": {"source": "omarchy", "page": "Shell Tools #", "section": "manual", "version": "4.0.0", "contains": ["Ctrl + R", "command history"]}},
+    {"id": "ssh-port-forward", "query": "Which shell functions forward a remote development port to localhost and list active SSH forwards?", "file": "manual_shell-functions.json", "expected": {"source": "omarchy", "page": "Shell Functions #", "section": "manual", "version": "4.0.0", "contains": ["fip:", "lip:"]}},
+    {"id": "windows-vm-resources", "query": "Which file controls the resource allocation of the Windows Docker virtual machine?", "file": "manual_windows-vm.json", "expected": {"source": "omarchy", "page": "Windows VM #", "section": "manual", "version": "4.0.0", "contains": ["~/.config/windows/docker-compose.yml", "resource allocation"]}},
+    {"id": "fingerprint-setup", "query": "How do I enable fingerprint authentication for the lock screen and sudo?", "file": "manual_hardware-authentication.json", "expected": {"source": "omarchy", "page": "Hardware authentication #", "section": "manual", "version": "4.0.0", "contains": ["Setup > Security > Fingerprint", "sudo"]}},
+    {"id": "clipboard-history", "query": "How do I open the clipboard history to retrieve an older copied image or text?", "file": "manual_universal-clipboard-history.json", "expected": {"source": "omarchy", "page": "Unified Clipboard & History #", "section": "manual", "version": "4.0.0", "contains": ["Super + Ctrl + V", "text and images"]}},
+    {"id": "ocr", "query": "How can I extract text from a selected screen region and copy it to the clipboard?", "file": "manual_text-extraction-dictation.json", "expected": {"source": "omarchy", "page": "Text Extraction & Dictation #", "section": "manual", "version": "4.0.0", "contains": ["Super + Ctrl + PrtScr", "tesseract"]}},
+    {"id": "dictation-config", "query": "Where can I configure Voxtype dictation and change its speech model?", "file": "manual_text-extraction-dictation.json", "expected": {"source": "omarchy", "page": "Text Extraction & Dictation #", "section": "manual", "version": "4.0.0", "contains": ["~/.config/voxtype/config.toml", "voxtype setup model"]}},
+    {"id": "neovim-leader", "query": "What is the LazyVim leader key and how do I fuzzy find a file in Neovim?", "file": "manual_neovim.json", "expected": {"source": "omarchy", "page": "Neovim #", "section": "manual", "version": "4.0.0", "contains": ["leader key", "Space Space - Fuzzy-find"]}}
+  ]
+}
