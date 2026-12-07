@@ -6,6 +6,7 @@ OPTIMIZED: Uses batch processing for 10x faster ingestion.
 
 import os
 import json
+import hashlib
 from pathlib import Path
 import chromadb
 from sentence_transformers import SentenceTransformer
@@ -125,7 +126,11 @@ def ingest_source(source_name, source_dir):
                     
                 chunks = chunk_text(content)
                 for i, chunk in enumerate(chunks):
-                    doc_id = f"{source}_{page}_{section_idx}_{section}_{i}".replace(" ", "_").replace("/", "_")[:100]
+                    doc_id = f"{source}_{page}_{section_idx}_{section}_{i}".replace(" ", "_").replace("/", "_")
+                    if len(doc_id) > 100:
+                        # Truncating alone collides when a long page title eats the chunk index:
+                        # keep a readable prefix plus a hash of the full id.
+                        doc_id = doc_id[:80] + "_" + hashlib.sha1(doc_id.encode()).hexdigest()[:16]
                     
                     # ADD TO BATCH INSTEAD OF PROCESSING IMMEDIATELY
                     processor.add(

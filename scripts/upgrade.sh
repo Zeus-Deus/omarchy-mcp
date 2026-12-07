@@ -137,6 +137,9 @@ docker exec omarchy-mcp-server python scripts/8_download_omarchy_releases.py
 echo "  📦 Processing release notes..."
 docker exec omarchy-mcp-server python scripts/9_clean_omarchy_releases.py
 
+echo "  📄 Processing Omarchy 4.x manual (omarchy.org)..."
+docker exec omarchy-mcp-server python scripts/10_clean_omarchy_v4_manual.py
+
 # ============================================================
 # STEP 4: Ingest to ChromaDB
 # ============================================================

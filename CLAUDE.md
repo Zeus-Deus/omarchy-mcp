@@ -17,7 +17,9 @@ Each bumped version is preserved in `data/snapshots/omarchy-<version>-processed/
 
 ## Numbered scripts (data pipeline)
 
-`1_download_archwiki.sh` (pacman) → `2_download_hyprland.sh` (git) → `3_download_omarchy.sh` (wget mirror + git clone) → `4_clean_archwiki.py` → `5_clean_hyprland.py` → `6_clean_omarchy.py` → `7_ingest_to_chroma.py` → `8_download_omarchy_releases.py` (GitHub API, capped at `max_version`) → `9_clean_omarchy_releases.py`.
+`1_download_archwiki.sh` (pacman) → `2_download_hyprland.sh` (git) → `3_download_omarchy.sh` (wget mirror + git clone) → `4_clean_archwiki.py` → `5_clean_hyprland.py` → `6_clean_omarchy.py` → `7_ingest_to_chroma.py` → `8_download_omarchy_releases.py` (GitHub API, capped at `max_version`) → `9_clean_omarchy_releases.py` → `10_clean_omarchy_v4_manual.py`.
+
+Since Omarchy 4 the manual lives on omarchy.org/manual; learn.omacom.io only keeps the Omarchy 3 manual "for legacy installations". Script 10 indexes the omarchy.org manual with the pinned version and relabels the learn.omacom.io pages as version `3-legacy`, priority 2, so the current manual ranks first.
 
 `create_snapshot.sh` copies `data/processed/omarchy/` + `data/processed/omarchy_releases/` into `data/snapshots/omarchy-<version>-processed/`.
 

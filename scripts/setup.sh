@@ -60,6 +60,7 @@ if [ "$RESTORED_FROM_SNAPSHOT" = false ]; then
     echo "🧹 Cleaning Omarchy documentation..."
     docker exec omarchy-mcp-server python scripts/6_clean_omarchy.py
     docker exec omarchy-mcp-server python scripts/9_clean_omarchy_releases.py
+    docker exec omarchy-mcp-server python scripts/10_clean_omarchy_v4_manual.py
 fi
 
 # Ingest everything
